@@ -1,0 +1,443 @@
+
+/* Основные настройки */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #233344;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1150px;
+    width: 90%;
+    margin: 0 auto;
+}
+
+section {
+    padding: 65px 0;
+}
+
+h1, h2, h3 {
+    color: #19334a;
+}
+
+h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+h3 {
+    margin-bottom: 10px;
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+ul, ol {
+    padding-left: 25px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+a {
+    text-decoration: none;
+}
+
+.gray-section {
+    background-color: #f3f6f8;
+}
+
+
+/* Шапка сайта */
+
+header {
+    background-color: #19334a;
+    padding: 20px 0;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+    color: white;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #8ed4f0;
+}
+
+
+/* Главный экран */
+
+.hero {
+    background-color: #e8f2f5;
+    padding: 80px 0;
+}
+
+.two-columns {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+}
+
+.two-columns > div {
+    flex: 1;
+    min-width: 0;
+}
+
+.subtitle {
+    color: #176d91;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    margin-top: 15px;
+    margin-bottom: 25px;
+}
+
+.hero p {
+    font-size: 19px;
+    margin-bottom: 30px;
+}
+
+.button {
+    display: inline-block;
+    background-color: #176d91;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 6px;
+}
+
+.button:hover {
+    background-color: #125571;
+}
+
+
+/* Изображения */
+
+.section-image {
+    width: 46%;
+    height: 330px;
+    object-fit: cover;
+    border-radius: 10px;
+    background-color: #dce7ed;
+}
+
+
+/* Заголовки разделов */
+
+.section-title {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.section-description {
+    text-align: center;
+    color: #647483;
+    margin-bottom: 35px;
+}
+
+
+/* Карточки протоколов */
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    background-color: white;
+    border: 1px solid #dce4e9;
+    border-radius: 8px;
+    padding: 25px;
+    width: 31%;
+}
+
+.card:hover {
+    border-color: #176d91;
+}
+
+.number {
+    color: #176d91;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.card h3 {
+    font-size: 25px;
+    margin-top: 10px;
+}
+
+.card p {
+    font-size: 15px;
+}
+
+
+/* Сравнительная таблица */
+
+.table-wrapper {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    margin-bottom: 25px;
+}
+
+th, td {
+    border: 1px solid #d4dfe5;
+    padding: 15px;
+    text-align: left;
+}
+
+th {
+    background-color: #19334a;
+    color: white;
+}
+
+tr:nth-child(even) {
+    background-color: #f3f6f8;
+}
+
+td:first-child {
+    font-weight: bold;
+    color: #176d91;
+}
+
+.conclusion {
+    background-color: #e8f2f5;
+    border-left: 4px solid #176d91;
+    padding: 25px;
+    margin-top: 30px;
+}
+
+.conclusion p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* Основные угрозы */
+
+.threat {
+    border-left: 3px solid #176d91;
+    padding-left: 15px;
+    margin-bottom: 20px;
+}
+
+.threat h3 {
+    font-size: 19px;
+}
+
+.threat p {
+    margin-bottom: 0;
+}
+
+
+/* Рекомендации */
+
+.recommendations li {
+    padding: 5px 0;
+}
+
+
+/* Интерактивная памятка */
+
+.checklist {
+    max-width: 750px;
+    margin: 0 auto;
+    background-color: white;
+    border: 1px solid #dce4e9;
+    border-radius: 8px;
+    padding: 25px;
+}
+
+.checklist label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px;
+    border-bottom: 1px solid #e3e9ed;
+    cursor: pointer;
+}
+
+.checklist label:last-child {
+    border-bottom: none;
+}
+
+.checklist label:hover {
+    background-color: #f3f6f8;
+}
+
+.checklist input {
+    width: 19px;
+    height: 19px;
+    accent-color: #176d91;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.note {
+    text-align: center;
+    font-size: 14px;
+    color: #647483;
+    margin-top: 20px;
+}
+
+
+/* Источники */
+
+.sources {
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+.sources a {
+    display: block;
+    padding: 12px 0;
+    color: #176d91;
+    border-bottom: 1px solid #dce4e9;
+}
+
+.sources a:hover {
+    text-decoration: underline;
+}
+
+
+/* Подвал сайта */
+
+footer {
+    background-color: #19334a;
+    color: white;
+    text-align: center;
+    padding: 40px 0;
+}
+
+footer h3 {
+    color: white;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+footer p {
+    margin-bottom: 7px;
+    font-size: 15px;
+}
+
+footer a {
+    display: inline-block;
+    color: #8ed4f0;
+    margin-top: 15px;
+}
+
+.copyright {
+    color: #b7c8d6;
+    margin-top: 25px;
+}
+
+
+/* Адаптация под планшеты и телефоны */
+
+@media (max-width: 800px) {
+
+    .header-content {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .two-columns {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .section-image {
+        width: 100%;
+        height: 280px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero-text {
+        text-align: center;
+    }
+
+    .card {
+        width: 47%;
+    }
+
+    section {
+        padding: 40px 0;
+    }
+}
+
+@media (max-width: 500px) {
+
+    .card {
+        width: 100%;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    h2, .section-title {
+        font-size: 26px;
+    }
+
+    .section-image {
+        height: 230px;
+    }
+
+    th, td {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    .checklist {
+        padding: 10px;
+    }
+}

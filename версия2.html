@@ -1,0 +1,415 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Безопасность умного дома</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container header-content">
+            <a href="#" class="logo">Smart Home / IoT</a>
+            <nav>
+                <a href="#about">О технологии</a>
+                <a href="#protocols">Протоколы</a>
+                <a href="#comparison">Сравнение</a>
+                <a href="#security">Безопасность</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container two-columns">
+            <div class="hero-text">
+                <span class="subtitle">Учебный проект — 2026</span>
+
+                <h1>Умный дом.<br>Безопасная связь.</h1>
+
+                <p>
+                    Исследование протоколов передачи данных
+                    в концепции «Умный дом» и оценка
+                    их защищённости.
+                </p>
+
+                <a href="#protocols" class="button">
+                    Изучить протоколы
+                </a>
+            </div>
+
+            <img src="1.png"
+                 alt="Современный умный дом"
+                 class="section-image">
+        </div>
+    </section>
+    <section id="about">
+        <div class="container two-columns">
+
+            <img src="2.png"
+                 alt="Устройства умного дома"
+                 class="section-image">
+
+            <div>
+                <h2>Что такое умный дом?</h2>
+
+                <p>
+                    Умный дом — это система автоматизации
+                    жилых помещений, в которой различные
+                    устройства объединены в единую сеть.
+                </p>
+
+                <p>
+                    Основой умного дома является Интернет
+                    вещей (IoT). Он позволяет устройствам
+                    обмениваться данными и выполнять
+                    команды пользователя.
+                </p>
+
+                <h3>Основные компоненты:</h3>
+
+                <ul>
+                    <li>Датчики движения и температуры.</li>
+                    <li>Умные розетки и освещение.</li>
+                    <li>Камеры видеонаблюдения.</li>
+                    <li>Контроллеры и устройства управления.</li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="protocols" class="gray-section">
+        <div class="container">
+
+            <h2 class="section-title">Протоколы передачи данных</h2>
+
+            <p class="section-description">
+                Основные технологии, используемые
+                в системах умного дома.
+            </p>
+
+            <div class="cards">
+
+                <div class="card">
+                    <span class="number">01</span>
+                    <h3>MQTT</h3>
+                    <p>
+                        Лёгкий протокол обмена сообщениями
+                        между устройствами по модели
+                        «издатель — подписчик».
+                    </p>
+                    <p><b>Защита:</b> TLS.</p>
+                    <p><b>Особенность:</b> небольшой объём служебных данных.</p>
+                </div>
+
+                <div class="card">
+                    <span class="number">02</span>
+                    <h3>CoAP</h3>
+                    <p>
+                        Протокол передачи данных для
+                        устройств с ограниченными
+                        вычислительными ресурсами.
+                    </p>
+                    <p><b>Защита:</b> DTLS, OSCORE.</p>
+                    <p><b>Особенность:</b> компактные сообщения.</p>
+                </div>
+
+                <div class="card">
+                    <span class="number">03</span>
+                    <h3>Zigbee</h3>
+                    <p>
+                        Беспроводная технология, которая
+                        позволяет объединять устройства
+                        в ячеистую сеть.
+                    </p>
+                    <p><b>Защита:</b> AES-128.</p>
+                    <p><b>Особенность:</b> низкое энергопотребление.</p>
+                </div>
+
+                <div class="card">
+                    <span class="number">04</span>
+                    <h3>Z-Wave</h3>
+                    <p>
+                        Беспроводная технология,
+                        предназначенная для автоматизации
+                        жилых помещений.
+                    </p>
+                    <p><b>Защита:</b> AES-128, Security S2.</p>
+                    <p><b>Особенность:</b> низкое энергопотребление.</p>
+                </div>
+
+                <div class="card">
+                    <span class="number">05</span>
+                    <h3>Wi-Fi</h3>
+                    <p>
+                        Распространённая технология
+                        беспроводной связи, обеспечивающая
+                        высокую скорость передачи данных.
+                    </p>
+                    <p><b>Защита:</b> WPA2 / WPA3.</p>
+                    <p><b>Особенность:</b> высокая скорость связи.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="comparison">
+        <div class="container">
+
+            <h2 class="section-title">Сравнение протоколов</h2>
+
+            <p class="section-description">
+                Сравнительный анализ характеристик
+                и механизмов защиты.
+            </p>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Протокол</th>
+                            <th>Механизм защиты</th>
+                            <th>Аутентификация</th>
+                            <th>Применение</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>MQTT</td>
+                            <td>TLS</td>
+                            <td>Пароли, сертификаты</td>
+                            <td>Обмен сообщениями</td>
+                        </tr>
+
+                        <tr>
+                            <td>CoAP</td>
+                            <td>DTLS, OSCORE</td>
+                            <td>Ключи, сертификаты</td>
+                            <td>Датчики и IoT</td>
+                        </tr>
+
+                        <tr>
+                            <td>Zigbee</td>
+                            <td>AES-128</td>
+                            <td>Ключи</td>
+                            <td>Датчики, освещение</td>
+                        </tr>
+
+                        <tr>
+                            <td>Z-Wave</td>
+                            <td>AES-128, S2</td>
+                            <td>Ключи</td>
+                            <td>Домашняя автоматизация</td>
+                        </tr>
+
+                        <tr>
+                            <td>Wi-Fi</td>
+                            <td>WPA2 / WPA3</td>
+                            <td>Пароль, сертификаты</td>
+                            <td>Камеры, бытовая техника</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="conclusion">
+                <h3>Результат исследования</h3>
+
+                <p>
+                    Универсального протокола, подходящего
+                    для всех устройств, не существует.
+                    Уровень защищённости зависит от
+                    используемых механизмов шифрования,
+                    аутентификации и правильной настройки.
+                </p>
+
+                <p>
+                    MQTT и CoAP работают на прикладном уровне,
+                    поэтому могут использоваться совместно
+                    с технологиями сетевого подключения.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="security" class="gray-section">
+        <div class="container two-columns">
+
+            <div>
+                <h2>Основные угрозы безопасности</h2>
+
+                <div class="threat">
+                    <h3>Перехват данных</h3>
+                    <p>
+                        Получение конфиденциальной информации
+                        при передаче по незащищённым каналам.
+                    </p>
+                </div>
+
+                <div class="threat">
+                    <h3>Подмена устройства</h3>
+                    <p>
+                        Подключение постороннего устройства
+                        под видом доверенного.
+                    </p>
+                </div>
+
+                <div class="threat">
+                    <h3>Отказ в обслуживании (DoS)</h3>
+                    <p>
+                        Нарушение нормальной работы
+                        устройств и сетевых сервисов.
+                    </p>
+                </div>
+
+                <div class="threat">
+                    <h3>Несанкционированный доступ</h3>
+                    <p>
+                        Получение доступа к устройствам
+                        без разрешения владельца.
+                    </p>
+                </div>
+            </div>
+
+            <img src="3.png"
+                 alt="Информационная безопасность умного дома"
+                 class="section-image">
+
+        </div>
+    </section>
+
+    <section id="recommendations">
+        <div class="container two-columns">
+
+            <img src="4.png"
+                 alt="Домашний Wi-Fi маршрутизатор"
+                 class="section-image">
+
+            <div>
+                <h2>Как защитить умный дом?</h2>
+
+                <p>
+                    Для повышения безопасности домашней
+                    сети рекомендуется соблюдать
+                    следующие правила:
+                </p>
+
+                <ol class="recommendations">
+                    <li>Использовать сложные и уникальные пароли.</li>
+                    <li>Регулярно обновлять прошивки устройств.</li>
+                    <li>Использовать защищённые соединения.</li>
+                    <li>Выделить отдельную сеть для IoT.</li>
+                    <li>Отключать ненужные функции устройств.</li>
+                    <li>Ограничивать удалённый доступ.</li>
+                    <li>Проверять подключённые устройства.</li>
+                </ol>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="gray-section">
+        <div class="container">
+
+            <h2 class="section-title">Проверь свой умный дом</h2>
+
+            <p class="section-description">
+                Отметь меры безопасности, которые
+                уже используются в твоей домашней сети.
+            </p>
+
+            <div class="checklist">
+
+                <label>
+                    <input type="checkbox">
+                    Стандартные пароли заменены
+                </label>
+
+                <label>
+                    <input type="checkbox">
+                    Прошивки устройств обновлены
+                </label>
+
+                <label>
+                    <input type="checkbox">
+                    Используется WPA2 или WPA3
+                </label>
+
+                <label>
+                    <input type="checkbox">
+                    Создана отдельная сеть для IoT
+                </label>
+
+                <label>
+                    <input type="checkbox">
+                    Ненужный удалённый доступ отключён
+                </label>
+
+                <label>
+                    <input type="checkbox">
+                    Список подключённых устройств проверен
+                </label>
+
+            </div>
+
+            <p class="note">
+                Памятка предназначена для самостоятельной
+                проверки и не выполняет автоматическое
+                сканирование сети.
+            </p>
+
+        </div>
+    </section>
+
+    <section id="sources">
+        <div class="container">
+
+            <h2 class="section-title">Источники информации</h2>
+
+            <div class="sources">
+                <a href="https://mqtt.org/" target="_blank">
+                    MQTT — официальный сайт
+                </a>
+
+                <a href="https://www.rfc-editor.org/rfc/rfc7252"
+                   target="_blank">
+                    CoAP — техническая спецификация
+                </a>
+
+                <a href="https://csa-iot.org/" target="_blank">
+                    Zigbee — Connectivity Standards Alliance
+                </a>
+
+                <a href="https://z-wavealliance.org/" target="_blank">
+                    Z-Wave Alliance
+                </a>
+
+                <a href="https://www.wi-fi.org/" target="_blank">
+                    Wi-Fi Alliance
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <h3>Smart Home / IoT</h3>
+
+            <p>Проектно-исследовательская работа</p>
+            <p>Выполнил: Сивенков Евгений</p>
+            <p>Группа: ИСП-7-25</p>
+            <p>Руководитель: Фадеева Л. В.</p>
+            <p>Челябинский энергетический колледж им. С. М. Кирова</p>
+            <p class="copyright">2026 — Учебный проект</p>
+
+            <a href="#">Вернуться наверх ↑</a>
+        </div>
+    </footer>
+
+</body>
+</html>
